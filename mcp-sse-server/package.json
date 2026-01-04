@@ -1,9 +1,12 @@
 {
-  "name": "mcp-sse-server",
+  "name": "@iflow-mcp/cnych-mcp-sse-demo",
   "version": "1.0.0",
   "description": "MCP SSE 服务器实现",
   "main": "dist/mcp-sse-server.js",
   "type": "module",
+  "bin": {
+    "mcp-sse-demo": "dist/stdio-server.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/mcp-sse-server.js",
